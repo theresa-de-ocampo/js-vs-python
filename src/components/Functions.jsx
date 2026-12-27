@@ -39,6 +39,28 @@ export default function Functions() {
       python: [["greeting(name='Teriz', age=26)"]]
     },
     {
+      description: "Arbitrary Arguments",
+      javascript: [
+        [
+          "function sum(...args) {",
+          {
+            text: "// body",
+            className: "indent-1"
+          },
+          "}"
+        ]
+      ],
+      python: [
+        [
+          "def sum(*args):",
+          {
+            text: "# body",
+            className: "indent-1"
+          }
+        ]
+      ]
+    },
+    {
       description: "Return Tuple",
       javascript: [["// No direct equivalent"]],
       python: [["return x, y, z"]]

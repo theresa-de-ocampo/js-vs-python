@@ -1,0 +1,11 @@
+
+python
+itertools.count()
+next()
+next(\_heading_counter)
+next(rimp_tank_ids) if index in rimp_indexes else next(numeric_tank_ids)
+switch case
+
+in python does the if statement create a separate variable scope?
+
+No, an if statement does not create a separate variable scope in Python. Python is a function-scoped and module-scoped language, meaning it does not use block-level scoping.
